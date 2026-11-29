@@ -4,7 +4,7 @@
         <title>abdell.dev</title>
         <link>https://abdell.dev</link>
         <description>Artículos sobre desarrollo web</description>
-        <lastBuildDate>Sun, 29 Nov 2026 11:38:40 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 29 Nov 2026 22:01:20 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>es</language>
@@ -15,7 +15,7 @@
             <link>https://abdell.dev/articulos/abrgit-cliente-de-git-de-escritorio</link>
             <guid isPermaLink="false">https://abdell.dev/articulos/abrgit-cliente-de-git-de-escritorio</guid>
             <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[Manual de ABRGit 0.3.1, un cliente de Git para Windows y Linux. Cubre la instalación, cómo abrir y clonar repositorios, leer el grafo, hacer stage por líneas, hacer commit, fetch, pull y push, ramas, merge y rebase arrastrando, rebase interactivo, conflictos, deshacer con Ctrl+Z, stashes, Git Flow, bisect, parches, worktrees, submódulos, LFS, pull requests de GitHub y GitLab, identidades y claves SSH.]]></description>
+            <description><![CDATA[Manual de ABRGit, un cliente de Git para Windows y Linux. Cubre la instalación y las actualizaciones automáticas, cómo abrir y clonar repositorios, leer el grafo, hacer stage por líneas, hacer commit, fetch, pull y push, ramas, merge y rebase arrastrando, rebase interactivo, conflictos, deshacer con Ctrl+Z, stashes, Git Flow, bisect, parches, worktrees, submódulos, LFS, pull requests de GitHub y GitLab, identidades y claves SSH.]]></description>
         </item>
         <item>
             <title><![CDATA[Mi CV es un juego de Game Boy Advance]]></title>
