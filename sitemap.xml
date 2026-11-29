@@ -42,6 +42,9 @@
             <image:loc>https://abdell.dev/images/posts/abreader-tu-biblioteca-en-el-navegador/biblioteca.webp</image:loc>
         </image:image>
         <image:image>
+            <image:loc>https://abdell.dev/images/projects/abrgit.svg</image:loc>
+        </image:image>
+        <image:image>
             <image:loc>https://abdell.dev/images/projects/subfetch.svg</image:loc>
         </image:image>
         <image:image>
@@ -50,6 +53,9 @@
     </url>
     <url>
         <loc>https://abdell.dev/articulos/</loc>
+        <image:image>
+            <image:loc>https://abdell.dev/images/projects/abrgit.svg</image:loc>
+        </image:image>
         <image:image>
             <image:loc>https://abdell.dev/images/projects/subfetch.svg</image:loc>
         </image:image>
@@ -76,9 +82,6 @@
         </image:image>
         <image:image>
             <image:loc>https://abdell.dev/images/projects/image-viewer.svg</image:loc>
-        </image:image>
-        <image:image>
-            <image:loc>https://abdell.dev/images/projects/image-tools.svg</image:loc>
         </image:image>
     </url>
     <url>
@@ -163,6 +166,9 @@
         </image:image>
         <image:image>
             <image:loc>https://abdell.dev/images/projects/menucreator.svg</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://abdell.dev/images/projects/abrgit.svg</image:loc>
         </image:image>
         <image:image>
             <image:loc>https://abdell.dev/images/posts/abreader-tu-biblioteca-en-el-navegador/biblioteca.webp</image:loc>
@@ -533,6 +539,49 @@
         </image:image>
         <image:image>
             <image:loc>https://abdell.dev/images/posts/abreader-tu-biblioteca-en-el-navegador/lector-movil.webp</image:loc>
+        </image:image>
+    </url>
+    <url>
+        <loc>https://abdell.dev/articulos/abrgit-cliente-de-git-de-escritorio/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <image:image>
+            <image:loc>https://abdell.dev/images/posts/abrgit/principal.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://abdell.dev/images/posts/abrgit/detalle-commit.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://abdell.dev/images/posts/abrgit/filtro.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://abdell.dev/images/posts/abrgit/paleta.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://abdell.dev/images/posts/abrgit/diff.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://abdell.dev/images/posts/abrgit/imagen.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://abdell.dev/images/posts/abrgit/commit.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://abdell.dev/images/posts/abrgit/menu-commit.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://abdell.dev/images/posts/abrgit/rebase.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://abdell.dev/images/posts/abrgit/reflog.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://abdell.dev/images/posts/abrgit/stashes.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://abdell.dev/images/posts/abrgit/gitflow.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://abdell.dev/images/posts/abrgit/ajustes.webp</image:loc>
         </image:image>
     </url>
     <url>
@@ -1391,6 +1440,18 @@
         </image:image>
     </url>
     <url>
+        <loc>https://abdell.dev/etiquetas/escritorio/</loc>
+        <image:image>
+            <image:loc>https://abdell.dev/images/projects/abrgit.svg</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://abdell.dev/images/projects/abr-transfer.svg</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://abdell.dev/images/projects/image-viewer.svg</image:loc>
+        </image:image>
+    </url>
+    <url>
         <loc>https://abdell.dev/etiquetas/extensiones/</loc>
         <image:image>
             <image:loc>https://abdell.dev/images/projects/cookie-nuke.svg</image:loc>
@@ -1510,6 +1571,9 @@
     <url>
         <loc>https://abdell.dev/etiquetas/productividad/</loc>
         <image:image>
+            <image:loc>https://abdell.dev/images/projects/abrgit.svg</image:loc>
+        </image:image>
+        <image:image>
             <image:loc>https://abdell.dev/images/projects/menucreator.svg</image:loc>
         </image:image>
         <image:image>
@@ -1563,6 +1627,9 @@
     </url>
     <url>
         <loc>https://abdell.dev/etiquetas/proyectos/</loc>
+        <image:image>
+            <image:loc>https://abdell.dev/images/projects/abrgit.svg</image:loc>
+        </image:image>
         <image:image>
             <image:loc>https://abdell.dev/images/projects/menucreator.svg</image:loc>
         </image:image>
@@ -1820,6 +1887,27 @@
         </image:image>
         <image:image>
             <image:loc>https://abdell.dev/images/projects/abreader.svg</image:loc>
+        </image:image>
+    </url>
+    <url>
+        <loc>https://abdell.dev/proyectos/abrgit/</loc>
+        <image:image>
+            <image:loc>https://abdell.dev/images/posts/abrgit/principal.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://abdell.dev/images/posts/abrgit/diff.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://abdell.dev/images/posts/abrgit/menu-commit.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://abdell.dev/images/posts/abrgit/rebase.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://abdell.dev/images/posts/abrgit/paleta.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://abdell.dev/images/projects/abrgit.svg</image:loc>
         </image:image>
     </url>
     <url>
@@ -2228,4 +2316,4 @@
         </image:image>
     </url>
 </urlset>
-<!-- XML Sitemap generated by @nuxtjs/sitemap v8.0.15 at 2026-11-28T12:11:18.251Z -->
+<!-- XML Sitemap generated by @nuxtjs/sitemap v8.0.15 at 2026-11-29T11:38:49.250Z -->

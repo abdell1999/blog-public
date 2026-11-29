@@ -4,12 +4,19 @@
         <title>abdell.dev</title>
         <link>https://abdell.dev</link>
         <description>Artículos sobre desarrollo web</description>
-        <lastBuildDate>Sat, 28 Nov 2026 12:11:00 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 29 Nov 2026 11:38:40 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>es</language>
         <copyright>2026 abdell</copyright>
         <atom:link href="https://abdell.dev/rss.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[ABRGit: manual completo de mi cliente de Git de escritorio]]></title>
+            <link>https://abdell.dev/articulos/abrgit-cliente-de-git-de-escritorio</link>
+            <guid isPermaLink="false">https://abdell.dev/articulos/abrgit-cliente-de-git-de-escritorio</guid>
+            <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Manual de ABRGit 0.3.1, un cliente de Git para Windows y Linux. Cubre la instalación, cómo abrir y clonar repositorios, leer el grafo, hacer stage por líneas, hacer commit, fetch, pull y push, ramas, merge y rebase arrastrando, rebase interactivo, conflictos, deshacer con Ctrl+Z, stashes, Git Flow, bisect, parches, worktrees, submódulos, LFS, pull requests de GitHub y GitLab, identidades y claves SSH.]]></description>
+        </item>
         <item>
             <title><![CDATA[Mi CV es un juego de Game Boy Advance]]></title>
             <link>https://abdell.dev/articulos/abdell-gba-mi-cv-en-una-game-boy-advance</link>
@@ -142,13 +149,6 @@
             <guid isPermaLink="false">https://abdell.dev/articulos/abr-image-viewer-un-visor-de-imagenes-con-mosaicos</guid>
             <pubDate>Sun, 08 Nov 2026 00:00:00 GMT</pubDate>
             <description><![CDATA[Un visor de imágenes para Windows, Linux y el navegador que no sube nada a ningún sitio. Ve varias fotos a la vez en mosaicos que puedes diseñar tú, cada una con su zoom y su giro, con autoreproducción por páginas o por celda, galería con búsqueda y favoritos, metadatos EXIF y atajos que se cambian. Cómo se instala y cómo se usa.]]></description>
-        </item>
-        <item>
-            <title><![CDATA[ABR Image Tools por dentro: comandos, OCR en un worker y unos tests que no probaban nada]]></title>
-            <link>https://abdell.dev/articulos/abr-image-tools-por-dentro</link>
-            <guid isPermaLink="false">https://abdell.dev/articulos/abr-image-tools-por-dentro</guid>
-            <pubDate>Sat, 07 Nov 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[Cómo está hecho un editor de imágenes que funciona entero en el navegador. Clean Architecture con el patrón Command, un historial de deshacer que se corrompía de cuatro formas distintas, gestos táctiles que se cancelan sin dejar rastro, Tesseract y MediaPipe para encontrar DNI y caras, un procesamiento por lotes con censura editable, seis modelos de IA en local y la suite E2E que estuvo meses sin ejecutarse por tres fallos apilados.]]></description>
         </item>
     </channel>
 </rss>
