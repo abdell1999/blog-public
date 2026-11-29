@@ -1,0 +1,1 @@
+import{s as a,c as s,a as e,C as t}from"./BdogFVAs.js";import{_ as i}from"./nNA1Jncw.js";import"./B2U7U_-L.js";import"./H2JNzEiz.js";import"./DahtkOzW.js";import"./BFqKTeqZ.js";import"./DKPILNh0.js";var n={parser:e,get db(){return new t},renderer:s,styles:a,init:i(r=>{r.class||(r.class={}),r.class.arrowMarkerAbsolute=r.arrowMarkerAbsolute},"init")};export{n as diagram};

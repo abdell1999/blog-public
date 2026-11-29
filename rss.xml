@@ -4,12 +4,19 @@
         <title>abdell.dev</title>
         <link>https://abdell.dev</link>
         <description>Artículos sobre desarrollo web</description>
-        <lastBuildDate>Sun, 29 Nov 2026 22:01:20 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 29 Nov 2026 23:56:32 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>es</language>
         <copyright>2026 abdell</copyright>
         <atom:link href="https://abdell.dev/rss.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[ABRGit por dentro: un cliente de Git en Rust y Tauri que usa el Git del sistema]]></title>
+            <link>https://abdell.dev/articulos/abrgit-por-dentro</link>
+            <guid isPermaLink="false">https://abdell.dev/articulos/abrgit-por-dentro</guid>
+            <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Cómo está hecho ABRGit, un cliente de Git de escritorio con Tauri 2, Rust y Nuxt. Por qué lanza el Git del sistema en vez de usar libgit2, cómo responde a las passphrases y contraseñas sin terminal con su propio ejecutable, cómo se deshace casi cualquier operación sin perder trabajo, cómo habla con GitHub y GitLab sin una librería HTTP, cómo se actualiza solo con instaladores firmados y cómo se prueba con unos 2.800 tests.]]></description>
+        </item>
         <item>
             <title><![CDATA[ABRGit: manual completo de mi cliente de Git de escritorio]]></title>
             <link>https://abdell.dev/articulos/abrgit-cliente-de-git-de-escritorio</link>
@@ -137,18 +144,11 @@
             <description><![CDATA[Una aplicación para Windows y Linux que manda archivos y carpetas de un equipo a otro por la red de casa. Sin carpetas compartidas, sin permisos del sistema, sin cuentas y sin subir nada a internet. El que envía crea una sesión con enlace y QR y acepta cada conexión con un PIN, y el que recibe descarga con la app o desde cualquier navegador. Cómo se instala y cómo se usa.]]></description>
         </item>
         <item>
-            <title><![CDATA[ABR Image Viewer por dentro: una web, una app de 2 MB y un escritorio que creía ser la web]]></title>
+            <title><![CDATA[ABR Viewer por dentro: una web, una app de 2 MB y un escritorio que creía ser la web]]></title>
             <link>https://abdell.dev/articulos/abr-image-viewer-por-dentro</link>
             <guid isPermaLink="false">https://abdell.dev/articulos/abr-image-viewer-por-dentro</guid>
             <pubDate>Mon, 09 Nov 2026 00:00:00 GMT</pubDate>
             <description><![CDATA[Cómo está hecho un visor de imágenes que es a la vez una web y una app de escritorio con Tauri. El patrón NativeBridge para no preguntar nunca en qué plataforma estás, la detección de Tauri que falló en silencio durante cinco meses, abrir con doble clic desde el explorador, el mosaico como celdas en porcentajes, un gestor de memoria para galerías grandes y por qué elegí Tauri y no Electron.]]></description>
-        </item>
-        <item>
-            <title><![CDATA[ABR Image Viewer: un visor de imágenes ligero, privado y con mosaicos a mi gusto]]></title>
-            <link>https://abdell.dev/articulos/abr-image-viewer-un-visor-de-imagenes-con-mosaicos</link>
-            <guid isPermaLink="false">https://abdell.dev/articulos/abr-image-viewer-un-visor-de-imagenes-con-mosaicos</guid>
-            <pubDate>Sun, 08 Nov 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[Un visor de imágenes para Windows, Linux y el navegador que no sube nada a ningún sitio. Ve varias fotos a la vez en mosaicos que puedes diseñar tú, cada una con su zoom y su giro, con autoreproducción por páginas o por celda, galería con búsqueda y favoritos, metadatos EXIF y atajos que se cambian. Cómo se instala y cómo se usa.]]></description>
         </item>
     </channel>
 </rss>
