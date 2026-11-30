@@ -4,7 +4,7 @@
         <title>abdell.dev</title>
         <link>https://abdell.dev</link>
         <description>Artículos sobre desarrollo web</description>
-        <lastBuildDate>Mon, 30 Nov 2026 11:07:19 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 30 Nov 2026 21:16:00 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>es</language>
@@ -88,18 +88,18 @@
             <description><![CDATA[El manual de OCR Web, una herramienta de OCR que funciona entera en el navegador, también con japonés y chino. La empecé por los mangas. Para traducir un cómic en otro idioma, primero hay que sacar el texto de la imagen. Aquí explico cómo elegir el motor, cómo leer y corregir el resultado, cómo convertir un PDF escaneado en uno buscable y qué hace la app con tus datos.]]></description>
         </item>
         <item>
-            <title><![CDATA[ABR Liftlog por dentro: una PWA de entrenamiento sin servidor]]></title>
+            <title><![CDATA[ABR Liftlog por dentro: una PWA offline-first que sincroniza móvil y ordenador sin servidor]]></title>
             <link>https://abdell.dev/articulos/abr-liftlog-por-dentro</link>
             <guid isPermaLink="false">https://abdell.dev/articulos/abr-liftlog-por-dentro</guid>
             <pubDate>Tue, 17 Nov 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[Cómo está hecha una aplicación para registrar entrenamientos que funciona sin conexión y guarda todo en el móvil. Una especificación con ocho principios como punto de partida, IndexedDB con Dexie como fuente de verdad, rutinas versionadas que nunca reescriben el historial, comparaciones por máquina, un calendario que no cuenta como falta lo que no tocaba, paquetes de rutina con imágenes, copias verificadas con SHA-256 y Google Drive sin backend.]]></description>
+            <description><![CDATA[Cómo está hecha una aplicación de entrenamiento que funciona sin conexión, guarda todo en el móvil y se sincroniza entre dispositivos a través del Google Drive del usuario, sin backend. Una especificación con ocho principios, IndexedDB con Dexie y diez versiones de esquema, rutinas versionadas que nunca reescriben el historial, una fusión pura con tombstones y variantes probada con datos aleatorios, una migración de formato ensayada con datos reales, esquemas congelados para que una versión antigua no rompa nada y 310 tests.]]></description>
         </item>
         <item>
-            <title><![CDATA[ABR Liftlog: apuntar cada serie del gimnasio desde el móvil]]></title>
+            <title><![CDATA[ABR Liftlog: guía completa para apuntar cada serie del gimnasio desde el móvil]]></title>
             <link>https://abdell.dev/articulos/abr-liftlog-registro-de-entrenamientos</link>
             <guid isPermaLink="false">https://abdell.dev/articulos/abr-liftlog-registro-de-entrenamientos</guid>
             <pubDate>Mon, 16 Nov 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[Una aplicación web para el móvil con la que llevo el registro de mis entrenamientos, pensada para usarla entre serie y serie. Rutinas con la foto de cada máquina, series con peso, repeticiones y RIR, lo que hiciste la última vez en esa máquina, calendario, estadísticas y copias en Google Drive. Cómo se carga una rutina, cómo se registra un entrenamiento y cómo la compartimos un compañero y yo sin mezclar nuestros datos.]]></description>
+            <description><![CDATA[La guía completa de ABR Liftlog, una aplicación web para el móvil con la que llevo el registro de mis entrenamientos. Cómo empezar con una de sus tres rutinas de serie o con la tuya, registrar series por peso, repeticiones o tiempo, usar el descanso con aviso, cambiar de máquina, ver lo que hiciste la última vez, corregir una sesión, leer el calendario y las estadísticas, sincronizar el móvil y el ordenador con Google Drive y compartir una rutina con un compañero sin mezclar los datos.]]></description>
         </item>
         <item>
             <title><![CDATA[ABRjson por dentro: un editor de JSON que no toca lo que no cambias]]></title>
