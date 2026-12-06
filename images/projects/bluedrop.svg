@@ -1,53 +1,39 @@
 <svg viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
-    <defs>
-        <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-            <stop offset="0%" stop-color="#1E293B" />
-            <stop offset="100%" stop-color="#0F172A" />
-        </linearGradient>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1E293B"/>
+      <stop offset="1" stop-color="#0B1222"/>
+    </linearGradient>
+    <linearGradient id="brand" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#38BDF8"/>
+      <stop offset="1" stop-color="#2563EB"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.42" r="0.5">
+      <stop offset="0" stop-color="#38BDF8" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
 
-        <linearGradient id="brandColor" x1="0%" y1="0%" x2="0%" y2="100%">
-            <stop offset="0%" stop-color="#38BDF8" />
-            <stop offset="100%" stop-color="#2563EB" />
-        </linearGradient>
-    </defs>
+  <g id="background">
+    <rect width="512" height="512" fill="url(#bg)"/>
+    <circle cx="256" cy="250" r="200" fill="url(#glow)"/>
+  </g>
 
-    <rect width="512" height="512" rx="112" fill="url(#bgGrad)" />
+  <ellipse cx="256" cy="404" rx="54" ry="10" fill="#000000" opacity="0.35"/>
 
-    <g id="parksense-icon">
-        
-        <path d="M256,48 C163.2,48 88,123.2 88,216 C88,348 256,480 256,480 C256,480 424,348 424,216 C424,123.2 348.8,48 256,48 Z" 
-              fill="rgba(255, 255, 255, 0.03)" 
-              stroke="#FFFFFF" 
-              stroke-width="12" 
-              stroke-linejoin="round"/>
+  <path id="pin" fill="url(#brand)"
+        d="M256 120 C195 120 146 169 146 230 C146 315 256 400 256 400 C256 400 366 315 366 230 C366 169 317 120 256 120 Z"/>
+  <circle cx="256" cy="232" r="70" fill="#FFFFFF"/>
 
-        <ellipse cx="256" cy="274" rx="80" ry="8" fill="#000000" opacity="0.4" />
-
-        <g stroke="#38BDF8" stroke-width="8" stroke-linecap="round" fill="none">
-            <path d="M 240 145 Q 256 135 272 145" />
-            <path d="M 225 125 Q 256 100 287 125" />
-            <path d="M 210 105 Q 256 70 302 105" />
-        </g>
-
-        <g id="car">
-            <rect x="200" y="240" width="20" height="30" rx="6" fill="#64748B" />
-            <rect x="292" y="240" width="20" height="30" rx="6" fill="#64748B" />
-
-            <rect x="174" y="208" width="16" height="10" rx="3" fill="url(#brandColor)" />
-            <rect x="322" y="208" width="16" height="10" rx="3" fill="url(#brandColor)" />
-
-            <path d="M 220 160 Q 256 150 292 160 L 310 210 L 202 210 Z" fill="url(#brandColor)" />
-            
-            <rect x="186" y="210" width="140" height="40" rx="12" fill="url(#brandColor)" />
-
-            <path d="M 225 168 Q 256 160 287 168 L 300 205 L 212 205 Z" fill="#0F172A" />
-
-            <circle cx="210" cy="230" r="6" fill="#FFFFFF" />
-            <circle cx="302" cy="230" r="6" fill="#FFFFFF" />
-
-            <rect x="236" y="226" width="40" height="8" rx="4" fill="#0F172A" />
-
-            <rect x="246" y="242" width="20" height="4" rx="2" fill="#FFFFFF" opacity="0.8" />
-        </g>
-    </g>
+  <g id="car" fill="#0F172A">
+    <rect x="214" y="254" width="20" height="24" rx="6"/>
+    <rect x="278" y="254" width="20" height="24" rx="6"/>
+    <rect x="194" y="219" width="16" height="9" rx="3"/>
+    <rect x="302" y="219" width="16" height="9" rx="3"/>
+    <path d="M224 226 L234 196 Q256 188 278 196 L288 226 Z"/>
+    <rect x="204" y="222" width="104" height="40" rx="14"/>
+  </g>
+  <path d="M234 220 L241 203 Q256 198 271 203 L278 220 Z" fill="#FFFFFF"/>
+  <circle cx="224" cy="242" r="8" fill="#38BDF8"/>
+  <circle cx="288" cy="242" r="8" fill="#38BDF8"/>
 </svg>
