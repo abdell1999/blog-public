@@ -4,12 +4,19 @@
         <title>abdell.dev</title>
         <link>https://abdell.dev</link>
         <description>Artículos sobre desarrollo web</description>
-        <lastBuildDate>Sat, 05 Dec 2026 22:49:45 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 06 Dec 2026 13:16:34 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>es</language>
         <copyright>2026 abdell</copyright>
         <atom:link href="https://abdell.dev/rss.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[Vado: manual completo de mi auditor de accesibilidad web]]></title>
+            <link>https://abdell.dev/articulos/vado-auditar-la-accesibilidad-de-una-web</link>
+            <guid isPermaLink="false">https://abdell.dev/articulos/vado-auditar-la-accesibilidad-de-una-web</guid>
+            <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Manual de Vado, una herramienta para auditar la accesibilidad de sitios web. Cubre organizaciones, proyectos y roles, cómo lanzar una revisión y seguirla en directo, cómo leer el veredicto y la lista de qué arreglar primero, el inspector, la comparación entre revisiones, la estructura y la legibilidad, las comprobaciones de seguridad y SEO, las tecnologías y el informe de mantenimiento de WordPress, las auditorías de conformidad con la declaración de accesibilidad y el informe para el cliente, las revisiones programadas con aviso por correo, la exportación y la extensión de Chrome para las páginas que bloquea una protección anti-bots.]]></description>
+        </item>
         <item>
             <title><![CDATA[ABRGit por dentro: un cliente de Git en Rust y Tauri que usa el Git del sistema]]></title>
             <link>https://abdell.dev/articulos/abrgit-por-dentro</link>
@@ -142,13 +149,6 @@
             <guid isPermaLink="false">https://abdell.dev/articulos/abr-transfer-pasar-archivos-por-la-red-local</guid>
             <pubDate>Tue, 10 Nov 2026 00:00:00 GMT</pubDate>
             <description><![CDATA[Una aplicación para Windows y Linux que manda archivos y carpetas de un equipo a otro por la red de casa. Sin carpetas compartidas, sin permisos del sistema, sin cuentas y sin subir nada a internet. El que envía crea una sesión con enlace y QR y acepta cada conexión con un PIN, y el que recibe descarga con la app o desde cualquier navegador. Cómo se instala y cómo se usa.]]></description>
-        </item>
-        <item>
-            <title><![CDATA[ABR Viewer por dentro: una web, una app de 2 MB y un escritorio que creía ser la web]]></title>
-            <link>https://abdell.dev/articulos/abr-image-viewer-por-dentro</link>
-            <guid isPermaLink="false">https://abdell.dev/articulos/abr-image-viewer-por-dentro</guid>
-            <pubDate>Mon, 09 Nov 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[Cómo está hecho un visor de imágenes que es a la vez una web y una app de escritorio con Tauri. El patrón NativeBridge para no preguntar nunca en qué plataforma estás, la detección de Tauri que falló en silencio durante cinco meses, abrir con doble clic desde el explorador, el mosaico como celdas en porcentajes, un gestor de memoria para galerías grandes y por qué elegí Tauri y no Electron.]]></description>
         </item>
     </channel>
 </rss>

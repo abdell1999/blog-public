@@ -3,6 +3,9 @@
     <url>
         <loc>https://abdell.dev/</loc>
         <image:image>
+            <image:loc>https://abdell.dev/images/projects/vado.svg</image:loc>
+        </image:image>
+        <image:image>
             <image:loc>https://abdell.dev/images/projects/menucreator.svg</image:loc>
         </image:image>
         <image:image>
@@ -24,10 +27,7 @@
             <image:loc>https://abdell.dev/images/projects/pokestore.svg</image:loc>
         </image:image>
         <image:image>
-            <image:loc>https://abdell.dev/images/projects/bluedrop.svg</image:loc>
-        </image:image>
-        <image:image>
-            <image:loc>https://abdell.dev/images/posts/menucreator/panel.webp</image:loc>
+            <image:loc>https://abdell.dev/images/posts/vado/revision.webp</image:loc>
         </image:image>
         <image:image>
             <image:loc>https://abdell.dev/images/posts/abdell-gba/titulo.webp</image:loc>
@@ -44,6 +44,9 @@
     </url>
     <url>
         <loc>https://abdell.dev/articulos/</loc>
+        <image:image>
+            <image:loc>https://abdell.dev/images/projects/vado.svg</image:loc>
+        </image:image>
         <image:image>
             <image:loc>https://abdell.dev/images/projects/abrgit.svg</image:loc>
         </image:image>
@@ -71,9 +74,6 @@
         <image:image>
             <image:loc>https://abdell.dev/images/projects/abr-transfer.svg</image:loc>
         </image:image>
-        <image:image>
-            <image:loc>https://abdell.dev/images/projects/image-viewer.svg</image:loc>
-        </image:image>
     </url>
     <url>
         <loc>https://abdell.dev/contacto/</loc>
@@ -86,6 +86,9 @@
     </url>
     <url>
         <loc>https://abdell.dev/proyectos/</loc>
+        <image:image>
+            <image:loc>https://abdell.dev/images/projects/vado.svg</image:loc>
+        </image:image>
         <image:image>
             <image:loc>https://abdell.dev/images/projects/menucreator.svg</image:loc>
         </image:image>
@@ -162,7 +165,7 @@
             <image:loc>https://abdell.dev/images/projects/awesome-editor.svg</image:loc>
         </image:image>
         <image:image>
-            <image:loc>https://abdell.dev/images/posts/menucreator/panel.webp</image:loc>
+            <image:loc>https://abdell.dev/images/posts/vado/revision.webp</image:loc>
         </image:image>
     </url>
     <url>
@@ -1301,6 +1304,85 @@
         <lastmod>2026-11-24</lastmod>
     </url>
     <url>
+        <loc>https://abdell.dev/articulos/vado-auditar-la-accesibilidad-de-una-web/</loc>
+        <lastmod>2026-12-06</lastmod>
+        <image:image>
+            <image:loc>https://abdell.dev/images/posts/vado/revision.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://abdell.dev/images/posts/vado/miembros.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://abdell.dev/images/posts/vado/proyectos.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://abdell.dev/images/posts/vado/revisiones.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://abdell.dev/images/posts/vado/nuevo-escaneo.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://abdell.dev/images/posts/vado/escaneo-en-directo.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://abdell.dev/images/posts/vado/inspector.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://abdell.dev/images/posts/vado/resueltas.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://abdell.dev/images/posts/vado/estructura-legibilidad.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://abdell.dev/images/posts/vado/seguridad.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://abdell.dev/images/posts/vado/seo.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://abdell.dev/images/posts/vado/tecnologias.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://abdell.dev/images/posts/vado/mantenimiento.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://abdell.dev/images/posts/vado/auditoria-criterios.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://abdell.dev/images/posts/vado/auditoria.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://abdell.dev/images/posts/vado/declaracion.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://abdell.dev/images/posts/vado/informe-cliente.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://abdell.dev/images/posts/vado/programacion.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://abdell.dev/images/posts/vado/correo.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://abdell.dev/images/posts/vado/exportar.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://abdell.dev/images/posts/vado/extension-pendientes.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://abdell.dev/images/posts/vado/extension-cola.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://abdell.dev/images/posts/vado/extension-auditada.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://abdell.dev/images/posts/vado/navegador-tabla.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://abdell.dev/images/posts/vado/oscuro.webp</image:loc>
+        </image:image>
+    </url>
+    <url>
         <loc>https://abdell.dev/articulos/video-accessibility-atajos-de-youtube-en-cualquier-video/</loc>
         <lastmod>2026-10-26</lastmod>
         <image:image>
@@ -1384,6 +1466,18 @@
     <url>
         <loc>https://abdell.dev/articulos/youtube-like-shortcut-por-dentro/</loc>
         <lastmod>2026-10-30</lastmod>
+    </url>
+    <url>
+        <loc>https://abdell.dev/etiquetas/accesibilidad/</loc>
+        <image:image>
+            <image:loc>https://abdell.dev/images/projects/vado.svg</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://abdell.dev/images/projects/subfetch.svg</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://abdell.dev/images/projects/video-accessibility.svg</image:loc>
+        </image:image>
     </url>
     <url>
         <loc>https://abdell.dev/etiquetas/arquitectura/</loc>
@@ -1474,6 +1568,9 @@
     </url>
     <url>
         <loc>https://abdell.dev/etiquetas/extensiones/</loc>
+        <image:image>
+            <image:loc>https://abdell.dev/images/projects/vado.svg</image:loc>
+        </image:image>
         <image:image>
             <image:loc>https://abdell.dev/images/projects/cookie-nuke.svg</image:loc>
         </image:image>
@@ -1649,6 +1746,9 @@
     <url>
         <loc>https://abdell.dev/etiquetas/proyectos/</loc>
         <image:image>
+            <image:loc>https://abdell.dev/images/projects/vado.svg</image:loc>
+        </image:image>
+        <image:image>
             <image:loc>https://abdell.dev/images/projects/abrgit.svg</image:loc>
         </image:image>
         <image:image>
@@ -1734,6 +1834,15 @@
         </image:image>
         <image:image>
             <image:loc>https://abdell.dev/images/projects/image-viewer.svg</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://abdell.dev/images/projects/cipher.svg</image:loc>
+        </image:image>
+    </url>
+    <url>
+        <loc>https://abdell.dev/etiquetas/seguridad/</loc>
+        <image:image>
+            <image:loc>https://abdell.dev/images/projects/vado.svg</image:loc>
         </image:image>
         <image:image>
             <image:loc>https://abdell.dev/images/projects/cipher.svg</image:loc>
@@ -2313,6 +2422,30 @@
         </image:image>
     </url>
     <url>
+        <loc>https://abdell.dev/proyectos/vado/</loc>
+        <image:image>
+            <image:loc>https://abdell.dev/images/posts/vado/revision.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://abdell.dev/images/posts/vado/inspector.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://abdell.dev/images/posts/vado/extension-auditada.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://abdell.dev/images/posts/vado/seguridad.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://abdell.dev/images/posts/vado/auditoria.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://abdell.dev/images/posts/vado/oscuro.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://abdell.dev/images/projects/vado.svg</image:loc>
+        </image:image>
+    </url>
+    <url>
         <loc>https://abdell.dev/proyectos/video-accessibility/</loc>
         <image:image>
             <image:loc>https://abdell.dev/images/posts/video-accessibility/portada.webp</image:loc>
@@ -2340,4 +2473,4 @@
         </image:image>
     </url>
 </urlset>
-<!-- XML Sitemap generated by @nuxtjs/sitemap v8.0.15 at 2026-12-05T22:49:49.672Z -->
+<!-- XML Sitemap generated by @nuxtjs/sitemap v8.0.15 at 2026-12-06T13:16:42.756Z -->
