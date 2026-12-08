@@ -4,7 +4,7 @@
         <title>abdell.dev</title>
         <link>https://abdell.dev</link>
         <description>Artículos sobre desarrollo web</description>
-        <lastBuildDate>Tue, 08 Dec 2026 11:16:22 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 08 Dec 2026 16:17:36 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>es</language>
@@ -43,7 +43,7 @@
             <link>https://abdell.dev/articulos/abdell-gba-mi-cv-en-una-game-boy-advance</link>
             <guid isPermaLink="false">https://abdell.dev/articulos/abdell-gba-mi-cv-en-una-game-boy-advance</guid>
             <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[Hice un RPG corto para Game Boy Advance que hace de CV: cinco mapas, personajes, retos de programación y partida guardada. Está escrito en C, pesa 230 KB y se juega aquí mismo en el navegador.]]></description>
+            <description><![CDATA[Hice un RPG corto para Game Boy Advance que hace de CV: cinco mapas, personajes, retos de programación y partida guardada. Está escrito en C, pesa 213 KB y se juega aquí mismo en el navegador.]]></description>
         </item>
         <item>
             <title><![CDATA[SubFetch for YouTube: descarga los subtítulos de un vídeo en frases completas y pon los tuyos encima]]></title>
