@@ -4,12 +4,19 @@
         <title>abdell.dev</title>
         <link>https://abdell.dev</link>
         <description>Artículos sobre desarrollo web</description>
-        <lastBuildDate>Tue, 08 Dec 2026 16:17:36 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 09 Dec 2026 09:29:51 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>es</language>
         <copyright>2026 abdell</copyright>
         <atom:link href="https://abdell.dev/rss.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[ABR PDF Tools: comprimir, unir y tachar PDF sin subirlos a ningún sitio]]></title>
+            <link>https://abdell.dev/articulos/abr-pdf-tools-comprime-une-y-tacha-pdf-sin-subirlos</link>
+            <guid isPermaLink="false">https://abdell.dev/articulos/abr-pdf-tools-comprime-une-y-tacha-pdf-sin-subirlos</guid>
+            <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Manual de ABR PDF Tools, seis herramientas PDF que funcionan enteras en el navegador. Comprimir un PDF para que quepa en 1 o 2 MB, unir varios, extraer y reordenar páginas, tachar un DNI o una cuenta bancaria de forma que no se pueda recuperar e inspeccionar qué pesa en un archivo. Sin cuentas, sin subir nada y también sin conexión.]]></description>
+        </item>
         <item>
             <title><![CDATA[Vado por dentro: un auditor de accesibilidad con NestJS, colas y una extensión de Chrome]]></title>
             <link>https://abdell.dev/articulos/vado-por-dentro</link>
@@ -142,13 +149,6 @@
             <guid isPermaLink="false">https://abdell.dev/articulos/cookie-nuke-navegar-sin-dejar-rastro</guid>
             <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
             <description><![CDATA[Una extensión de Chrome que borra las cookies y los datos de un sitio cuando cierras su pestaña o te vas de él. La hice para el ordenador del trabajo, donde no quería dejar sesiones iniciadas ni cookies, y la uso también en el mío para que las webs me sigan menos. Cómo se instala, cómo la uso yo y qué no hace.]]></description>
-        </item>
-        <item>
-            <title><![CDATA[ABR Transfer por dentro: un servidor axum que vive lo que dura una sesión]]></title>
-            <link>https://abdell.dev/articulos/abr-transfer-por-dentro</link>
-            <guid isPermaLink="false">https://abdell.dev/articulos/abr-transfer-por-dentro</guid>
-            <pubDate>Wed, 11 Nov 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[Cómo está hecha una app de Tauri que pasa archivos entre equipos de la red local. Un servidor HTTP de Rust que se levanta en cada sesión, tokens de 256 bits y un PIN para aceptar conexiones, una sola API para la app y para el navegador, SHA-256 en los dos extremos y rutas validadas antes de leer y antes de escribir. Y lo que encontré al probarla con un archivo de 4 GB, que arreglé en la 1.2.0 con pausas que continúan con Range y un escritor de ZIP propio que no necesita volver atrás.]]></description>
         </item>
     </channel>
 </rss>
