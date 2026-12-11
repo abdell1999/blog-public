@@ -4,12 +4,19 @@
         <title>abdell.dev</title>
         <link>https://abdell.dev</link>
         <description>Artículos sobre desarrollo web</description>
-        <lastBuildDate>Thu, 10 Dec 2026 20:46:23 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 11 Dec 2026 08:57:35 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>es</language>
         <copyright>2026 abdell</copyright>
         <atom:link href="https://abdell.dev/rss.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[tauri-update-flow por dentro: el aviso de versiones nuevas de cuatro apps, en una librería]]></title>
+            <link>https://abdell.dev/articulos/tauri-update-flow-por-dentro</link>
+            <guid isPermaLink="false">https://abdell.dev/articulos/tauri-update-flow-por-dentro</guid>
+            <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Cómo está hecha tauri-update-flow, la librería de código abierto que lleva el aviso de versiones nuevas de mis cuatro apps de escritorio con Tauri. Un núcleo en TypeScript sin framework con una máquina de estados, componentes para Vue y un módulo de Nuxt, y un plugin de Rust que retiene la salida de la app hasta instalar la actualización. Por qué existe, qué decisiones tomé, cómo se integró en apps con necesidades distintas y el fallo que destapó la migración.]]></description>
+        </item>
         <item>
             <title><![CDATA[ABR PDF Tools por dentro: PDF en un Web Worker, tachado irreversible y compresión medida]]></title>
             <link>https://abdell.dev/articulos/abr-pdf-tools-por-dentro</link>
@@ -142,13 +149,6 @@
             <guid isPermaLink="false">https://abdell.dev/articulos/abrjson-json-grandes-sin-perderte</guid>
             <pubDate>Sat, 14 Nov 2026 00:00:00 GMT</pubDate>
             <description><![CDATA[Manual de ABRjson, un editor de JSON que funciona entero en el navegador, con el texto y un grafo del mismo documento lado a lado. Cómo abrir un archivo grande, moverte por el grafo, buscar una clave en todos los idiomas, cambiar un valor sin tocar nada más, validar con JSON Schema, guardar en el mismo archivo y trabajar sin dejar rastro en el navegador.]]></description>
-        </item>
-        <item>
-            <title><![CDATA[CookieNuke por dentro: borrar un sitio en el momento justo]]></title>
-            <link>https://abdell.dev/articulos/cookie-nuke-por-dentro</link>
-            <guid isPermaLink="false">https://abdell.dev/articulos/cookie-nuke-por-dentro</guid>
-            <pubDate>Fri, 13 Nov 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[Cómo está hecha una extensión de Chrome que limpia cookies y datos al cerrar un sitio. Un service worker de Manifest V3 que se duerme y tiene que recordar qué había en cada pestaña, la regla de esperar a la última pestaña, cookies particionadas y de dominio padre, datos que se borran de una pestaña que ya no existe y un periodo de gracia que sobrevive a reiniciar el navegador. Y la revisión que hice antes de la 2.0, con lo que encontré.]]></description>
         </item>
     </channel>
 </rss>
