@@ -1,2 +1,0 @@
-//# allFunctionsCalledOnLoad
-import{g as e,it as t}from"#entry";function n(){return t(`posts`,()=>e(`posts`).select(`title`,`description`,`date`,`path`,`tags`,`type`).where(`draft`,`!=`,!0).order(`date`,`DESC`).all())}export{n as t};
