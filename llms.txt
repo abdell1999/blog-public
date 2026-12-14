@@ -126,6 +126,7 @@ Web personal y blog de Abdellah Bukad-duh Rappani (abdell). Cada proyecto tiene 
 
 ## English
 
+- [Home (EN)](https://abdell.dev/en/): developer profile, featured projects, and technical articles in English
 - [English projects index](https://abdell.dev/en/projects/): Chrome extensions and local-first tools documented in English
 - [English articles index](https://abdell.dev/en/articles/): technical articles and guides documented in English
 - [About me (EN)](https://abdell.dev/en/about/): developer profile, experience, stack, and education

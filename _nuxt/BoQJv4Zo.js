@@ -1,2 +1,0 @@
-//# allFunctionsCalledOnLoad
-import{H as e,Rt as t,Vt as n,en as r}from"#entry";var i={},a={width:`14`,height:`14`,viewBox:`0 0 24 24`,fill:`none`,stroke:`currentColor`,"stroke-width":`2`,"stroke-linecap":`round`,"stroke-linejoin":`round`,"aria-hidden":`true`};function o(e,i){return r(),n(`svg`,a,[...i[0]||=[t(`path`,{d:`M7 7h10v10`},null,-1),t(`path`,{d:`M7 17 17 7`},null,-1)]])}var s=Object.assign(e(i,[[`render`,o]]),{__name:`AppExternalIcon`});export{s as t};
