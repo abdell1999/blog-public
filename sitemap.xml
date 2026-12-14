@@ -158,22 +158,31 @@
             <image:loc>https://abdell.dev/images/projects/abrgit.svg</image:loc>
         </image:image>
         <image:image>
-            <image:loc>https://abdell.dev/images/projects/abreader.svg</image:loc>
+            <image:loc>https://abdell.dev/images/projects/transcribe-local.svg</image:loc>
         </image:image>
         <image:image>
-            <image:loc>https://abdell.dev/images/projects/transcribe-local.svg</image:loc>
+            <image:loc>https://abdell.dev/images/projects/abreader.svg</image:loc>
         </image:image>
         <image:image>
             <image:loc>https://abdell.dev/images/projects/ai-upscaler.svg</image:loc>
         </image:image>
         <image:image>
-            <image:loc>https://abdell.dev/images/projects/youtube-like-shortcut.svg</image:loc>
-        </image:image>
-        <image:image>
-            <image:loc>https://abdell.dev/images/projects/simple-tts.png</image:loc>
+            <image:loc>https://abdell.dev/images/projects/subfetch.svg</image:loc>
         </image:image>
         <image:image>
             <image:loc>https://abdell.dev/images/projects/offline-converter.svg</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://abdell.dev/images/projects/youtube-like-shortcut.svg</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://abdell.dev/images/projects/awesome-editor.svg</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://abdell.dev/images/projects/tauri-update-flow.svg</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://abdell.dev/images/projects/tauri-release-kit.svg</image:loc>
         </image:image>
         <image:image>
             <image:loc>https://abdell.dev/images/posts/abdell-gba/titulo.webp</image:loc>
@@ -1807,6 +1816,12 @@
         <image:image>
             <image:loc>https://abdell.dev/images/projects/pdf-tools.svg</image:loc>
         </image:image>
+        <image:image>
+            <image:loc>https://abdell.dev/images/projects/tauri-update-flow.svg</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://abdell.dev/images/projects/tauri-release-kit.svg</image:loc>
+        </image:image>
     </url>
     <url>
         <loc>https://abdell.dev/etiquetas/accesibilidad/</loc>
@@ -2861,12 +2876,16 @@
     </url>
     <url>
         <loc>https://abdell.dev/proyectos/tauri-release-kit/</loc>
+        <xhtml:link rel="alternate" hreflang="es" href="https://abdell.dev/proyectos/tauri-release-kit/" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://abdell.dev/en/projects/tauri-release-kit/" />
         <image:image>
             <image:loc>https://abdell.dev/images/projects/tauri-release-kit.svg</image:loc>
         </image:image>
     </url>
     <url>
         <loc>https://abdell.dev/proyectos/tauri-update-flow/</loc>
+        <xhtml:link rel="alternate" hreflang="es" href="https://abdell.dev/proyectos/tauri-update-flow/" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://abdell.dev/en/projects/tauri-update-flow/" />
         <image:image>
             <image:loc>https://abdell.dev/images/posts/tauri-update-flow/aviso.webp</image:loc>
         </image:image>
@@ -3253,6 +3272,28 @@
         </image:image>
     </url>
     <url>
+        <loc>https://abdell.dev/en/projects/tauri-release-kit/</loc>
+        <xhtml:link rel="alternate" hreflang="es" href="https://abdell.dev/proyectos/tauri-release-kit/" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://abdell.dev/en/projects/tauri-release-kit/" />
+    </url>
+    <url>
+        <loc>https://abdell.dev/en/projects/tauri-update-flow/</loc>
+        <xhtml:link rel="alternate" hreflang="es" href="https://abdell.dev/proyectos/tauri-update-flow/" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://abdell.dev/en/projects/tauri-update-flow/" />
+        <image:image>
+            <image:loc>https://abdell.dev/images/posts/tauri-update-flow/aviso.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://abdell.dev/images/posts/tauri-update-flow/descarga.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://abdell.dev/images/posts/tauri-update-flow/lista.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://abdell.dev/images/posts/tauri-update-flow/confirmar.webp</image:loc>
+        </image:image>
+    </url>
+    <url>
         <loc>https://abdell.dev/en/projects/transcribe-local/</loc>
         <xhtml:link rel="alternate" hreflang="es" href="https://abdell.dev/proyectos/transcribe-local/" />
         <xhtml:link rel="alternate" hreflang="en" href="https://abdell.dev/en/projects/transcribe-local/" />
@@ -3321,4 +3362,4 @@
         </image:image>
     </url>
 </urlset>
-<!-- XML Sitemap generated by @nuxtjs/sitemap v8.0.15 at 2026-12-14T19:34:03.396Z -->
+<!-- XML Sitemap generated by @nuxtjs/sitemap v8.0.15 at 2026-12-14T19:39:38.629Z -->
