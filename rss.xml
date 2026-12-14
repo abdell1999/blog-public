@@ -4,12 +4,19 @@
         <title>abdell.dev</title>
         <link>https://abdell.dev</link>
         <description>Artículos sobre desarrollo web</description>
-        <lastBuildDate>Sat, 12 Dec 2026 08:15:01 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 14 Dec 2026 10:48:49 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>es</language>
         <copyright>2026 abdell</copyright>
         <atom:link href="https://abdell.dev/rss.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[tauri-release-kit por dentro: releases firmadas de Tauri desde mi PC, sin GitHub Actions]]></title>
+            <link>https://abdell.dev/articulos/tauri-release-kit-por-dentro</link>
+            <guid isPermaLink="false">https://abdell.dev/articulos/tauri-release-kit-por-dentro</guid>
+            <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Cómo está hecha tauri-release-kit, la herramienta de código abierto con la que publico las releases firmadas de mis cuatro apps de escritorio con Tauri. Compila Windows en local y Linux en Docker, genera el latest.json del actualizador y crea la release en GitHub. Por qué la saqué de cuatro scripts parecidos, la regla de la clave que evita dejar a los usuarios sin actualizaciones y los fallos que salieron al usarla de verdad.]]></description>
+        </item>
         <item>
             <title><![CDATA[tauri-update-flow por dentro: el aviso de versiones nuevas de cuatro apps, en una librería]]></title>
             <link>https://abdell.dev/articulos/tauri-update-flow-por-dentro</link>
@@ -142,13 +149,6 @@
             <guid isPermaLink="false">https://abdell.dev/articulos/abrjson-por-dentro</guid>
             <pubDate>Sun, 15 Nov 2026 00:00:00 GMT</pubDate>
             <description><![CDATA[Las decisiones detrás de un editor de JSON que funciona entero en el navegador y aguanta archivos de 10 MB, con las alternativas que descarté y lo que costó cada una. CodeMirror en vez de Monaco, un grafo SVG propio en vez de Cytoscape, el texto como única fuente de verdad, ediciones que solo cambian el fragmento editado, un índice espacial para dibujar solo lo visible, Web Locks para dos ventanas y un arnés de rendimiento que corta el despliegue.]]></description>
-        </item>
-        <item>
-            <title><![CDATA[ABRjson: trabajar con JSON de más de 1 MB sin perderte]]></title>
-            <link>https://abdell.dev/articulos/abrjson-json-grandes-sin-perderte</link>
-            <guid isPermaLink="false">https://abdell.dev/articulos/abrjson-json-grandes-sin-perderte</guid>
-            <pubDate>Sat, 14 Nov 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[Manual de ABRjson, un editor de JSON que funciona entero en el navegador, con el texto y un grafo del mismo documento lado a lado. Cómo abrir un archivo grande, moverte por el grafo, buscar una clave en todos los idiomas, cambiar un valor sin tocar nada más, validar con JSON Schema, guardar en el mismo archivo y trabajar sin dejar rastro en el navegador.]]></description>
         </item>
     </channel>
 </rss>
