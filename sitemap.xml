@@ -212,6 +212,8 @@
     </url>
     <url>
         <loc>https://abdell.dev/proyectos/</loc>
+        <xhtml:link rel="alternate" hreflang="es" href="https://abdell.dev/proyectos/" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://abdell.dev/en/projects/" />
         <image:image>
             <image:loc>https://abdell.dev/images/projects/vado.svg</image:loc>
         </image:image>
@@ -1666,6 +1668,44 @@
         <lastmod>2026-10-30</lastmod>
     </url>
     <url>
+        <loc>https://abdell.dev/en/projects/</loc>
+        <xhtml:link rel="alternate" hreflang="es" href="https://abdell.dev/proyectos/" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://abdell.dev/en/projects/" />
+        <image:image>
+            <image:loc>https://abdell.dev/images/projects/abrgit.svg</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://abdell.dev/images/projects/transcribe-local.svg</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://abdell.dev/images/projects/ai-upscaler.svg</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://abdell.dev/images/projects/youtube-like-shortcut.svg</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://abdell.dev/images/projects/simple-tts.png</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://abdell.dev/images/projects/devextractor.png</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://abdell.dev/images/projects/video-accessibility.svg</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://abdell.dev/images/projects/reddit-archive.svg</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://abdell.dev/images/projects/dualroute.svg</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://abdell.dev/images/projects/subfetch.svg</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://abdell.dev/images/projects/cookie-nuke.svg</image:loc>
+        </image:image>
+    </url>
+    <url>
         <loc>https://abdell.dev/etiquetas/accesibilidad/</loc>
         <image:image>
             <image:loc>https://abdell.dev/images/projects/vado.svg</image:loc>
@@ -2329,6 +2369,8 @@
     </url>
     <url>
         <loc>https://abdell.dev/proyectos/ai-upscaler/</loc>
+        <xhtml:link rel="alternate" hreflang="es" href="https://abdell.dev/proyectos/ai-upscaler/" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://abdell.dev/en/projects/ai-upscaler/" />
         <image:image>
             <image:loc>https://abdell.dev/images/posts/ai-upscaler/comparador.webp</image:loc>
         </image:image>
@@ -2407,6 +2449,8 @@
     </url>
     <url>
         <loc>https://abdell.dev/proyectos/cookie-nuke/</loc>
+        <xhtml:link rel="alternate" hreflang="es" href="https://abdell.dev/proyectos/cookie-nuke/" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://abdell.dev/en/projects/cookie-nuke/" />
         <image:image>
             <image:loc>https://abdell.dev/images/posts/cookie-nuke/popup.webp</image:loc>
         </image:image>
@@ -2425,6 +2469,8 @@
     </url>
     <url>
         <loc>https://abdell.dev/proyectos/devextractor/</loc>
+        <xhtml:link rel="alternate" hreflang="es" href="https://abdell.dev/proyectos/devextractor/" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://abdell.dev/en/projects/devextractor/" />
         <image:image>
             <image:loc>https://abdell.dev/images/posts/devextractor/portada.webp</image:loc>
         </image:image>
@@ -2443,6 +2489,8 @@
     </url>
     <url>
         <loc>https://abdell.dev/proyectos/dualroute/</loc>
+        <xhtml:link rel="alternate" hreflang="es" href="https://abdell.dev/proyectos/dualroute/" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://abdell.dev/en/projects/dualroute/" />
         <image:image>
             <image:loc>https://abdell.dev/images/posts/dualroute/popup.webp</image:loc>
         </image:image>
@@ -2635,6 +2683,8 @@
     </url>
     <url>
         <loc>https://abdell.dev/proyectos/reddit-archive/</loc>
+        <xhtml:link rel="alternate" hreflang="es" href="https://abdell.dev/proyectos/reddit-archive/" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://abdell.dev/en/projects/reddit-archive/" />
         <image:image>
             <image:loc>https://abdell.dev/images/posts/reddit-archive/portada.webp</image:loc>
         </image:image>
@@ -2653,6 +2703,8 @@
     </url>
     <url>
         <loc>https://abdell.dev/proyectos/simple-tts/</loc>
+        <xhtml:link rel="alternate" hreflang="es" href="https://abdell.dev/proyectos/simple-tts/" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://abdell.dev/en/projects/simple-tts/" />
         <image:image>
             <image:loc>https://abdell.dev/images/posts/simple-tts/portada.webp</image:loc>
         </image:image>
@@ -2677,6 +2729,8 @@
     </url>
     <url>
         <loc>https://abdell.dev/proyectos/subfetch/</loc>
+        <xhtml:link rel="alternate" hreflang="es" href="https://abdell.dev/proyectos/subfetch/" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://abdell.dev/en/projects/subfetch/" />
         <image:image>
             <image:loc>https://abdell.dev/images/posts/subfetch/menu-pistas.webp</image:loc>
         </image:image>
@@ -2763,6 +2817,8 @@
     </url>
     <url>
         <loc>https://abdell.dev/proyectos/video-accessibility/</loc>
+        <xhtml:link rel="alternate" hreflang="es" href="https://abdell.dev/proyectos/video-accessibility/" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://abdell.dev/en/projects/video-accessibility/" />
         <image:image>
             <image:loc>https://abdell.dev/images/posts/video-accessibility/portada.webp</image:loc>
         </image:image>
@@ -2781,6 +2837,8 @@
     </url>
     <url>
         <loc>https://abdell.dev/proyectos/youtube-like-shortcut/</loc>
+        <xhtml:link rel="alternate" hreflang="es" href="https://abdell.dev/proyectos/youtube-like-shortcut/" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://abdell.dev/en/projects/youtube-like-shortcut/" />
         <image:image>
             <image:loc>https://abdell.dev/images/posts/youtube-like-shortcut/portada.webp</image:loc>
         </image:image>
@@ -2821,6 +2879,134 @@
         </image:image>
     </url>
     <url>
+        <loc>https://abdell.dev/en/projects/ai-upscaler/</loc>
+        <xhtml:link rel="alternate" hreflang="es" href="https://abdell.dev/proyectos/ai-upscaler/" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://abdell.dev/en/projects/ai-upscaler/" />
+        <image:image>
+            <image:loc>https://abdell.dev/images/posts/ai-upscaler/comparador.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://abdell.dev/images/posts/ai-upscaler/anime.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://abdell.dev/images/posts/ai-upscaler/lote-listo.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://abdell.dev/images/posts/ai-upscaler/detalle.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://abdell.dev/images/posts/ai-upscaler/fondo-resultado.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://abdell.dev/images/posts/ai-upscaler/oscuro.webp</image:loc>
+        </image:image>
+    </url>
+    <url>
+        <loc>https://abdell.dev/en/projects/cookie-nuke/</loc>
+        <xhtml:link rel="alternate" hreflang="es" href="https://abdell.dev/proyectos/cookie-nuke/" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://abdell.dev/en/projects/cookie-nuke/" />
+        <image:image>
+            <image:loc>https://abdell.dev/images/posts/cookie-nuke/popup.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://abdell.dev/images/posts/cookie-nuke/lista.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://abdell.dev/images/posts/cookie-nuke/modo-proteccion.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://abdell.dev/images/posts/cookie-nuke/ajustes.webp</image:loc>
+        </image:image>
+    </url>
+    <url>
+        <loc>https://abdell.dev/en/projects/devextractor/</loc>
+        <xhtml:link rel="alternate" hreflang="es" href="https://abdell.dev/proyectos/devextractor/" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://abdell.dev/en/projects/devextractor/" />
+        <image:image>
+            <image:loc>https://abdell.dev/images/posts/devextractor/portada.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://abdell.dev/images/posts/devextractor/filtros.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://abdell.dev/images/posts/devextractor/opciones.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://abdell.dev/images/posts/devextractor/fuentes-destacado.webp</image:loc>
+        </image:image>
+    </url>
+    <url>
+        <loc>https://abdell.dev/en/projects/dualroute/</loc>
+        <xhtml:link rel="alternate" hreflang="es" href="https://abdell.dev/proyectos/dualroute/" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://abdell.dev/en/projects/dualroute/" />
+        <image:image>
+            <image:loc>https://abdell.dev/images/posts/dualroute/popup.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://abdell.dev/images/posts/dualroute/panel-rutas.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://abdell.dev/images/posts/dualroute/recordatorios.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://abdell.dev/images/posts/dualroute/historial.webp</image:loc>
+        </image:image>
+    </url>
+    <url>
+        <loc>https://abdell.dev/en/projects/reddit-archive/</loc>
+        <xhtml:link rel="alternate" hreflang="es" href="https://abdell.dev/proyectos/reddit-archive/" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://abdell.dev/en/projects/reddit-archive/" />
+        <image:image>
+            <image:loc>https://abdell.dev/images/posts/reddit-archive/portada.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://abdell.dev/images/posts/reddit-archive/post-comentarios.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://abdell.dev/images/posts/reddit-archive/estadisticas.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://abdell.dev/images/posts/reddit-archive/exportar.webp</image:loc>
+        </image:image>
+    </url>
+    <url>
+        <loc>https://abdell.dev/en/projects/simple-tts/</loc>
+        <xhtml:link rel="alternate" hreflang="es" href="https://abdell.dev/proyectos/simple-tts/" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://abdell.dev/en/projects/simple-tts/" />
+        <image:image>
+            <image:loc>https://abdell.dev/images/posts/simple-tts/portada.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://abdell.dev/images/posts/simple-tts/pdf.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://abdell.dev/images/posts/simple-tts/flotante.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://abdell.dev/images/posts/simple-tts/popup-reproducir.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://abdell.dev/images/posts/simple-tts/ventana.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://abdell.dev/images/posts/simple-tts/oscuro.webp</image:loc>
+        </image:image>
+    </url>
+    <url>
+        <loc>https://abdell.dev/en/projects/subfetch/</loc>
+        <xhtml:link rel="alternate" hreflang="es" href="https://abdell.dev/proyectos/subfetch/" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://abdell.dev/en/projects/subfetch/" />
+        <image:image>
+            <image:loc>https://abdell.dev/images/posts/subfetch/menu-pistas.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://abdell.dev/images/posts/subfetch/overlay.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://abdell.dev/images/posts/subfetch/popup-accesibilidad.webp</image:loc>
+        </image:image>
+    </url>
+    <url>
         <loc>https://abdell.dev/en/projects/transcribe-local/</loc>
         <xhtml:link rel="alternate" hreflang="es" href="https://abdell.dev/proyectos/transcribe-local/" />
         <xhtml:link rel="alternate" hreflang="en" href="https://abdell.dev/en/projects/transcribe-local/" />
@@ -2840,5 +3026,30 @@
             <image:loc>https://abdell.dev/images/posts/transcribe-local/oscuro.webp</image:loc>
         </image:image>
     </url>
+    <url>
+        <loc>https://abdell.dev/en/projects/video-accessibility/</loc>
+        <xhtml:link rel="alternate" hreflang="es" href="https://abdell.dev/proyectos/video-accessibility/" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://abdell.dev/en/projects/video-accessibility/" />
+        <image:image>
+            <image:loc>https://abdell.dev/images/posts/video-accessibility/portada.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://abdell.dev/images/posts/video-accessibility/reproductor-subtitulos.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://abdell.dev/images/posts/video-accessibility/popup-activo.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://abdell.dev/images/posts/video-accessibility/sonido-amplificado.webp</image:loc>
+        </image:image>
+    </url>
+    <url>
+        <loc>https://abdell.dev/en/projects/youtube-like-shortcut/</loc>
+        <xhtml:link rel="alternate" hreflang="es" href="https://abdell.dev/proyectos/youtube-like-shortcut/" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://abdell.dev/en/projects/youtube-like-shortcut/" />
+        <image:image>
+            <image:loc>https://abdell.dev/images/posts/youtube-like-shortcut/portada.webp</image:loc>
+        </image:image>
+    </url>
 </urlset>
-<!-- XML Sitemap generated by @nuxtjs/sitemap v8.0.15 at 2026-12-14T12:20:44.021Z -->
+<!-- XML Sitemap generated by @nuxtjs/sitemap v8.0.15 at 2026-12-14T12:33:04.825Z -->
