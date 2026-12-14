@@ -1,4 +1,4 @@
-const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["./DrWfzKmJ.js","./entry.BE23O0RR.css"])))=>i.map(i=>d[i]);
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["./DrWfzKmJ.js","./entry.BLy0CRIJ.css"])))=>i.map(i=>d[i]);
 import{r as e}from"./BEbTGGIc.js";import{Bt as t,Ft as n,G as r,H as i,J as a,K as o,Kt as s,Lt as c,Nt as l,Qt as ee,Rt as u,St as te,U as ne,Ut as d,Vt as f,W as re,Zt as ie,cn as p,en as m,fn as h,hn as g,it as ae,jt as oe,ln as _,mt as se,ot as v,q as ce,st as le,tn as y,un as ue,vn as b,wt as de}from"#entry";var x=`Eres el asistente del blog abdell.dev. Responde en el idioma de la pregunta, en pocas frases.
 Usa únicamente la información de los documentos. Si no la contienen, di: «No lo encuentro en el blog».
 No inventes proyectos, funciones, cifras ni enlaces. No escribas URLs.

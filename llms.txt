@@ -127,6 +127,7 @@ Web personal y blog de Abdellah Bukad-duh Rappani (abdell). Cada proyecto tiene 
 ## English
 
 - [English projects index](https://abdell.dev/en/projects/): Chrome extensions and local-first tools documented in English
+- [English articles index](https://abdell.dev/en/articles/): technical articles and guides documented in English
 - [About me (EN)](https://abdell.dev/en/about/): developer profile, experience, stack, and education
 - [Vado](https://abdell.dev/en/projects/vado/) (Extensión · Web): Web accessibility auditor: NestJS API, Puppeteer + axe-core worker, BullMQ queues, PostgreSQL, Angular dashboard, and Chrome extension.
 - [ABRGit](https://abdell.dev/en/projects/abrgit/) (Escritorio): Desktop Git GUI for Windows and Linux built with Tauri & Rust: commit graph, line staging, interactive rebase, conflicts, PRs, and Ctrl+Z undo.
