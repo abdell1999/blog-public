@@ -1,5 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="#2c5282" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-  <path d="M5.5 8.5 V 7.5 L 12 5.5 L 18.5 7.5 V 8.5"></path>
-  <path d="M7.5 17.5 L 12 21 L 16.5 17.5"></path>
-  <text x="12" y="15.8" font-family="system-ui, -apple-system, sans-serif" font-size="8.5" font-weight="600" text-anchor="middle" fill="#2c5282" stroke="none">ABR</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+  <rect width="24" height="24" rx="5" fill="#1d4877" stroke="none" />
+  <path d="M5.5 8.5 V 7.5 L 12 5.5 L 18.5 7.5 V 8.5" />
+  <path d="M7.5 17.5 L 12 21 L 16.5 17.5" />
+  <text x="12" y="15.8" font-family="system-ui, -apple-system, sans-serif" font-size="8.2" font-weight="700" text-anchor="middle" fill="#ffffff" stroke="none">ABR</text>
 </svg>
