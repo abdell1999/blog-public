@@ -1,1 +1,0 @@
-import{B as e,It as t,Qt as n,en as r,zt as i}from"#entry";var a={},o={class:`prose-table`};function s(e,a){return n(),i(`div`,o,[t(`table`,null,[r(e.$slots,`default`)])])}var c=Object.assign(e(a,[[`render`,s]]),{__name:`ProseTable`});export{c as default};

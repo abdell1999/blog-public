@@ -1,1 +1,0 @@
-import{B as e,Qt as t,zt as n}from"#entry";var r={};function i(e,r){return t(),n(`hr`)}var a=Object.assign(e(r,[[`render`,i]]),{__name:`ProseHr`});export{a as default};
