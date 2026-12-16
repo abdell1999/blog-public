@@ -59,6 +59,7 @@ Web personal y blog de Abdellah Bukad-duh Rappani (abdell). Cada proyecto tiene 
 - [tauri-update-flow](https://abdell.dev/proyectos/tauri-update-flow/) (Librería): Librería MIT para avisar de versiones nuevas en apps Tauri 2: núcleo en TypeScript, Vue y Nuxt, y un plugin de Rust que instala al cerrar la app.
 - [tauri-release-kit](https://abdell.dev/proyectos/tauri-release-kit/) (Librería): CLI MIT para publicar releases firmadas de apps Tauri 2 desde tu equipo: Windows en local, Linux en Docker, latest.json y release en GitHub.
 - [locale-flow](https://abdell.dev/proyectos/locale-flow/) (Librería): Librería MIT que elige el idioma del navegador, recuerda la elección y comprueba las traducciones: Vue, Nuxt, React, Angular y extensiones de Chrome.
+- [ai-model-fetch](https://abdell.dev/proyectos/ai-model-fetch/) (Librería): Librería MIT para descargar modelos de IA en el navegador con progreso, cancelación y sha256, y guardarlos en Cache Storage u OPFS. Con composable de Vue.
 
 ## Guías de uso
 
@@ -153,6 +154,7 @@ Web personal y blog de Abdellah Bukad-duh Rappani (abdell). Cada proyecto tiene 
 - [tauri-update-flow](https://abdell.dev/en/projects/tauri-update-flow/) (Librería): MIT auto-update library for Tauri 2 apps: TypeScript core, Vue and Nuxt adapters, and a Rust tray-quit plugin. Published on npm and crates.io.
 - [tauri-release-kit](https://abdell.dev/en/projects/tauri-release-kit/) (Librería): MIT CLI to build and publish signed Tauri 2 releases locally: Windows on host, Linux in Docker, key verification, latest.json, and GitHub Releases.
 - [locale-flow](https://abdell.dev/en/projects/locale-flow/) (Librería): MIT library that picks the browser language, remembers the choice and checks translation files: Vue, Nuxt, React, Angular and Chrome extensions.
+- [ai-model-fetch](https://abdell.dev/en/projects/ai-model-fetch/) (Librería): MIT library to download AI models in the browser with progress, cancel and sha256 checks, and keep them in Cache Storage or OPFS. Vue composable included.
 - [ABRGit under the hood: a Rust & Tauri Git client that uses your system Git](https://abdell.dev/en/articles/abrgit-under-the-hood/): How ABRGit works under the hood with Tauri & Rust: system Git, custom askpass helper, guarded Ctrl+Z undo snapshots, and curl-based GitHub API.
 - [TranscribeLocal under the hood: running Whisper in the browser and stopping it from hallucinating](https://abdell.dev/en/articles/transcribe-local-under-the-hood/): How TranscribeLocal runs Whisper in the browser, stops silence hallucinations, clusters speakers, and persists sessions in IndexedDB.
 - [AI Upscaler under the hood: running three neural networks inside a Chrome extension](https://abdell.dev/en/articles/ai-upscaler-under-the-hood/): How AI Upscaler runs Real-ESRGAN and U²-Net in a Chrome extension via ONNX Runtime Web: 112 px tiling, WebGPU ONNX patches, and MV3 workers.
