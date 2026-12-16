@@ -4,12 +4,19 @@
         <title>abdell.dev</title>
         <link>https://abdell.dev</link>
         <description>Artículos sobre desarrollo web</description>
-        <lastBuildDate>Wed, 16 Dec 2026 10:38:34 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 16 Dec 2026 11:07:10 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>es</language>
         <copyright>2026 abdell</copyright>
         <atom:link href="https://abdell.dev/rss.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[locale-flow por dentro: elegir, guardar y aplicar el idioma en catorce proyectos]]></title>
+            <link>https://abdell.dev/articulos/locale-flow-por-dentro</link>
+            <guid isPermaLink="false">https://abdell.dev/articulos/locale-flow-por-dentro</guid>
+            <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Cómo está hecha locale-flow, mi librería de código abierto para el idioma de webs y extensiones de Chrome. Elige el idioma, recuerda lo que eligió el usuario, pone el lang y el dir de la página y revisa las traducciones, con un núcleo en TypeScript sin framework y adaptadores para Vue, Nuxt, React, Angular y extensiones. Por qué existe y qué salió al integrarla en catorce proyectos.]]></description>
+        </item>
         <item>
             <title><![CDATA[tauri-release-kit por dentro: releases firmadas de Tauri desde mi PC, sin GitHub Actions]]></title>
             <link>https://abdell.dev/articulos/tauri-release-kit-por-dentro</link>
@@ -142,13 +149,6 @@
             <guid isPermaLink="false">https://abdell.dev/articulos/abr-liftlog-registro-de-entrenamientos</guid>
             <pubDate>Mon, 16 Nov 2026 00:00:00 GMT</pubDate>
             <description><![CDATA[La guía completa de ABR Liftlog, una aplicación web para el móvil con la que llevo el registro de mis entrenamientos. Cómo empezar con una de sus tres rutinas de serie o con la tuya, registrar series por peso, repeticiones o tiempo, usar el descanso con aviso, cambiar de máquina, ver lo que hiciste la última vez, corregir una sesión, leer el calendario y las estadísticas, sincronizar el móvil y el ordenador con Google Drive y compartir una rutina con un compañero sin mezclar los datos.]]></description>
-        </item>
-        <item>
-            <title><![CDATA[ABRjson por dentro: un editor de JSON que no toca lo que no cambias]]></title>
-            <link>https://abdell.dev/articulos/abrjson-por-dentro</link>
-            <guid isPermaLink="false">https://abdell.dev/articulos/abrjson-por-dentro</guid>
-            <pubDate>Sun, 15 Nov 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[Las decisiones detrás de un editor de JSON que funciona entero en el navegador y aguanta archivos de 10 MB, con las alternativas que descarté y lo que costó cada una. CodeMirror en vez de Monaco, un grafo SVG propio en vez de Cytoscape, el texto como única fuente de verdad, ediciones que solo cambian el fragmento editado, un índice espacial para dibujar solo lo visible, Web Locks para dos ventanas y un arnés de rendimiento que corta el despliegue.]]></description>
         </item>
     </channel>
 </rss>
