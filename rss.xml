@@ -4,12 +4,19 @@
         <title>abdell.dev</title>
         <link>https://abdell.dev</link>
         <description>Artículos sobre desarrollo web</description>
-        <lastBuildDate>Thu, 17 Dec 2026 22:43:28 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 18 Dec 2026 00:23:09 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>es</language>
         <copyright>2026 abdell</copyright>
         <atom:link href="https://abdell.dev/rss.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[ai-model-fetch por dentro: descargar y guardar modelos de IA en el navegador]]></title>
+            <link>https://abdell.dev/articulos/ai-model-fetch-por-dentro</link>
+            <guid isPermaLink="false">https://abdell.dev/articulos/ai-model-fetch-por-dentro</guid>
+            <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Cómo está hecha ai-model-fetch, mi librería de código abierto para descargar en el navegador los ficheros de un modelo de IA y guardarlos en Cache Storage o en OPFS. Progreso, corte de descargas paradas, cancelación, comprobación de tamaño y sha256, varias llamadas que comparten una descarga, y lo que salió al pasar a ella cuatro de mis apps.]]></description>
+        </item>
         <item>
             <title><![CDATA[locale-flow por dentro: elegir, guardar y aplicar el idioma en catorce proyectos]]></title>
             <link>https://abdell.dev/articulos/locale-flow-por-dentro</link>
@@ -142,13 +149,6 @@
             <guid isPermaLink="false">https://abdell.dev/articulos/abr-liftlog-por-dentro</guid>
             <pubDate>Tue, 17 Nov 2026 00:00:00 GMT</pubDate>
             <description><![CDATA[Cómo está hecha una aplicación de entrenamiento que funciona sin conexión, guarda todo en el móvil y se sincroniza entre dispositivos a través del Google Drive del usuario, sin backend. Una especificación con ocho principios, IndexedDB con Dexie y diez versiones de esquema, rutinas versionadas que nunca reescriben el historial, una fusión pura con tombstones y variantes probada con datos aleatorios, una migración de formato ensayada con datos reales, esquemas congelados para que una versión antigua no rompa nada y 310 tests.]]></description>
-        </item>
-        <item>
-            <title><![CDATA[ABR Liftlog: guía completa para apuntar cada serie del gimnasio desde el móvil]]></title>
-            <link>https://abdell.dev/articulos/abr-liftlog-registro-de-entrenamientos</link>
-            <guid isPermaLink="false">https://abdell.dev/articulos/abr-liftlog-registro-de-entrenamientos</guid>
-            <pubDate>Mon, 16 Nov 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[La guía completa de ABR Liftlog, una aplicación web para el móvil con la que llevo el registro de mis entrenamientos. Cómo empezar con una de sus tres rutinas de serie o con la tuya, registrar series por peso, repeticiones o tiempo, usar el descanso con aviso, cambiar de máquina, ver lo que hiciste la última vez, corregir una sesión, leer el calendario y las estadísticas, sincronizar el móvil y el ordenador con Google Drive y compartir una rutina con un compañero sin mezclar los datos.]]></description>
         </item>
     </channel>
 </rss>

@@ -94,6 +94,7 @@ Web personal y blog de Abdellah Bukad-duh Rappani (abdell). Cada proyecto tiene 
 
 ## Artículos técnicos
 
+- [ai-model-fetch por dentro: descargar y guardar modelos de IA en el navegador](https://abdell.dev/articulos/ai-model-fetch-por-dentro/): Cómo está hecha ai-model-fetch: descargar modelos de IA en el navegador con progreso, cancelación y sha256, y guardarlos en Cache Storage u OPFS.
 - [locale-flow por dentro: elegir, guardar y aplicar el idioma en catorce proyectos](https://abdell.dev/articulos/locale-flow-por-dentro/): Cómo está hecha locale-flow: elegir el idioma del navegador, guardar la elección y comprobar traducciones en Vue, Nuxt y extensiones de Chrome.
 - [tauri-release-kit por dentro: releases firmadas de Tauri desde mi PC, sin GitHub Actions](https://abdell.dev/articulos/tauri-release-kit-por-dentro/): Cómo publico releases firmadas de Tauri desde mi PC: Windows en local, Linux en Docker, latest.json y la regla de la clave de firma.
 - [tauri-update-flow por dentro: el aviso de versiones nuevas de cuatro apps, en una librería](https://abdell.dev/articulos/tauri-update-flow-por-dentro/): Cómo está hecha tauri-update-flow: máquina de estados en TypeScript, Vue y Nuxt, y un plugin de Rust que instala la actualización al cerrar la app.
