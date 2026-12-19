@@ -22,7 +22,7 @@ Web personal y blog de Abdellah Bukad-duh Rappani (abdell). Cada proyecto tiene 
 
 - [Vado](https://abdell.dev/proyectos/vado/) (Extensión · Web): Auditor de accesibilidad web: API NestJS, worker con Puppeteer y axe-core, colas BullMQ, PostgreSQL, dashboard Angular y extensión de Chrome.
 - [MenuCreator](https://abdell.dev/proyectos/menucreator/) (Web): Carta digital para restaurantes en Nuxt: panel para el hostelero, los 14 alérgenos, platos agotados al momento, QR y un editor que se prueba sin cuenta.
-- [ABReader](https://abdell.dev/proyectos/abreader/) (Web · Escritorio): ABReader, lector de libros electrónicos para web y escritorio: once formatos, anotaciones, vocabulario con repaso y voces neuronales en tu dispositivo.
+- [ABReader](https://abdell.dev/proyectos/abreader/) (Web · Escritorio): ABReader, lector de libros electrónicos para web y escritorio: catorce formatos, anotaciones, vocabulario con repaso y voces neuronales en tu dispositivo.
 - [TranscribeLocal](https://abdell.dev/proyectos/transcribe-local/) (Web): Transcribe audio y vídeo y saca subtítulos con Whisper en el navegador, sin subir nada. Guarda sesiones, distingue quién habla y exporta a SRT.
 - [ABR Cipher](https://abdell.dev/proyectos/cipher/) (Web): Suite de cifrado que funciona entera en el navegador: textos y archivos de varios GB con AES-256-GCM, notas que caducan y borrado seguro. Sin servidor.
 - [ABR Offline Converter](https://abdell.dev/proyectos/offline-converter/) (Web): Conversor de archivos en el navegador: imágenes, vídeo, PDF a Word, Word a PDF, ebooks y datos, y EPUB desde Markdown. Sin servidor y sin conexión.
@@ -127,7 +127,7 @@ Web personal y blog de Abdellah Bukad-duh Rappani (abdell). Cada proyecto tiene 
 - [TranscribeLocal por dentro: Whisper en el navegador y cómo dejó de inventarse frases](https://abdell.dev/articulos/transcribe-local-por-dentro/): Cómo ejecuta TranscribeLocal Whisper en el navegador, por qué se inventaba frases, cómo separa hablantes y cómo guarda las sesiones en IndexedDB.
 - [AI Upscaler por dentro: tres redes neuronales en una extensión de Chrome](https://abdell.dev/articulos/ai-upscaler-por-dentro/): Cómo ejecuta AI Upscaler Real-ESRGAN y U²-Net en el navegador con ONNX Runtime Web: mosaicos, modelos parcheados para WebGPU y los límites de Manifest V3.
 - [ABR Cipher por dentro: criptografía sin servidor, de la URL al disco](https://abdell.dev/articulos/abr-cipher-por-dentro/): Las decisiones detrás de ABR Cipher: solo Web Crypto, cifrado autenticado, secretos en la URL y un complemento en Rust que borra a nivel de disco.
-- [ABReader por dentro: el lector que no encontré, construido a mi medida](https://abdell.dev/articulos/abreader-por-dentro/): Voces neuronales en el navegador, sincronización entre dispositivos sin servidor y once formatos tras un mismo contrato: las decisiones de ABReader.
+- [ABReader por dentro: el lector que no encontré, construido a mi medida](https://abdell.dev/articulos/abreader-por-dentro/): Voces neuronales en el navegador, sincronización entre dispositivos sin servidor y catorce formatos tras un mismo contrato: las decisiones de ABReader.
 - [Cómo construí este blog: estático, sin servidor y sin coste de hosting](https://abdell.dev/articulos/arquitectura-de-este-blog/): Por qué elegí Nuxt y Markdown en lugar de WordPress, cómo separo el código del sitio publicado y cómo funcionan los artículos programados y el buscador.
 
 ## English
@@ -138,7 +138,7 @@ Web personal y blog de Abdellah Bukad-duh Rappani (abdell). Cada proyecto tiene 
 - [About me (EN)](https://abdell.dev/en/about/): developer profile, experience, stack, and education
 - [Vado](https://abdell.dev/en/projects/vado/) (Extensión · Web): Web accessibility auditor: NestJS API, Puppeteer + axe-core worker, BullMQ queues, PostgreSQL, Angular dashboard, and Chrome extension.
 - [ABRGit](https://abdell.dev/en/projects/abrgit/) (Escritorio): Desktop Git GUI for Windows and Linux built with Tauri & Rust: commit graph, line staging, interactive rebase, conflicts, PRs, and Ctrl+Z undo.
-- [ABReader](https://abdell.dev/en/projects/abreader/) (Web · Escritorio): Local-first ebook reader for web and desktop supporting 11 formats, notes, spaced-repetition vocabulary, and on-device neural TTS voices.
+- [ABReader](https://abdell.dev/en/projects/abreader/) (Web · Escritorio): Local-first ebook reader for web and desktop supporting 14 formats, notes, spaced-repetition vocabulary, and on-device neural TTS voices.
 - [TranscribeLocal](https://abdell.dev/en/projects/transcribe-local/) (Web): Transcribe audio and video with Whisper in your browser without uploading files. Edit line by line, separate speakers, and export SRT subtitles.
 - [AI Upscaler & Background Remover](https://abdell.dev/en/projects/ai-upscaler/) (Extensión): Chrome extension to upscale photos and anime 2x/4x with Real-ESRGAN and remove backgrounds with U²-Net locally on your device. No uploads.
 - [YouTube Like Shortcut](https://abdell.dev/en/projects/youtube-like-shortcut/) (Extensión): Chrome extension to like YouTube videos, Shorts, and livestreams with one key (L). Custom shortcut, Shorts-only mode, 15 languages, zero tracking.
