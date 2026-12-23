@@ -62,6 +62,7 @@ Web personal y blog de Abdellah Bukad-duh Rappani (abdell). Cada proyecto tiene 
 - [ai-model-fetch](https://abdell.dev/proyectos/ai-model-fetch/) (Librería): Librería MIT para descargar modelos de IA en el navegador con progreso, cancelación y sha256, y guardarlos en Cache Storage u OPFS. Con composable de Vue.
 - [theme-flow](https://abdell.dev/proyectos/theme-flow/) (Librería): Librería MIT de tema claro, oscuro o del sistema para extensiones y apps Tauri: sigue al sistema en directo y sincroniza páginas y ventanas. Vue y React.
 - [pages-deploy-kit](https://abdell.dev/proyectos/pages-deploy-kit/) (Librería): CLI MIT para publicar una web estática en otro repositorio de GitHub Pages, con la misma configuración en tu equipo y en GitHub Actions.
+- [Short Links & QR](https://abdell.dev/proyectos/short-links-qr/) (WordPress): Plugin gratuito de WordPress para crear enlaces cortos con tu dominio, contar clics y descargar códigos QR, sin servicios externos.
 
 ## Guías de uso
 
@@ -162,6 +163,7 @@ Web personal y blog de Abdellah Bukad-duh Rappani (abdell). Cada proyecto tiene 
 - [ai-model-fetch](https://abdell.dev/en/projects/ai-model-fetch/) (Librería): MIT library to download AI models in the browser with progress, cancel and sha256 checks, and keep them in Cache Storage or OPFS. Vue composable included.
 - [theme-flow](https://abdell.dev/en/projects/theme-flow/) (Librería): MIT library for light, dark and system theme in browser extensions and Tauri apps: follows the OS live and syncs pages and windows. Vue and React hooks.
 - [pages-deploy-kit](https://abdell.dev/en/projects/pages-deploy-kit/) (Librería): MIT CLI to publish a static site to a separate GitHub Pages repository, with the same config on your machine and in GitHub Actions.
+- [Short Links & QR](https://abdell.dev/en/projects/short-links-qr/) (WordPress): Free WordPress plugin for short links on your own domain, with click statistics, QR codes and a REST API. No external services.
 - [ABRGit under the hood: a Rust & Tauri Git client that uses your system Git](https://abdell.dev/en/articles/abrgit-under-the-hood/): How ABRGit works under the hood with Tauri & Rust: system Git, custom askpass helper, guarded Ctrl+Z undo snapshots, and curl-based GitHub API.
 - [DevExtractor under the hood: the decisions behind an extension that looks simple](https://abdell.dev/en/articles/devextractor-under-the-hood/): How DevExtractor, a Manifest V3 Chrome extension, works: inline SVGs, shadow DOM, ZIPs without blobs, single-file page saving, and web novels to EPUB.
 - [TranscribeLocal under the hood: running Whisper in the browser and stopping it from hallucinating](https://abdell.dev/en/articles/transcribe-local-under-the-hood/): How TranscribeLocal runs Whisper in the browser, stops silence hallucinations, clusters speakers, and persists sessions in IndexedDB.
