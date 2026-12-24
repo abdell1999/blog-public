@@ -4,12 +4,19 @@
         <title>abdell.dev</title>
         <link>https://abdell.dev</link>
         <description>Artículos sobre desarrollo web</description>
-        <lastBuildDate>Wed, 23 Dec 2026 22:00:02 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 24 Dec 2026 10:22:05 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>es</language>
         <copyright>2026 abdell</copyright>
         <atom:link href="https://abdell.dev/rss.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[Short Links & QR: enlaces cortos con tu dominio, desde tu WordPress]]></title>
+            <link>https://abdell.dev/articulos/short-links-qr-enlaces-cortos-en-tu-wordpress</link>
+            <guid isPermaLink="false">https://abdell.dev/articulos/short-links-qr-enlaces-cortos-en-tu-wordpress</guid>
+            <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Guía de Short Links & QR, mi plugin gratuito de WordPress para crear enlaces cortos con tu propio dominio. Cómo instalarlo, crear y corregir enlaces, ponerles caducidad, leer las estadísticas, descargar el código QR, ajustar la privacidad y usar la API, además de lo que todavía no hace.]]></description>
+        </item>
         <item>
             <title><![CDATA[pages-deploy-kit por dentro: desplegar en GitHub Pages igual desde mi equipo y desde Actions]]></title>
             <link>https://abdell.dev/articulos/pages-deploy-kit-por-dentro</link>
@@ -142,13 +149,6 @@
             <guid isPermaLink="false">https://abdell.dev/articulos/awesome-editor-un-editor-de-texto-para-cualquier-web</guid>
             <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
             <description><![CDATA[El manual de Awesome Editor, el editor de texto enriquecido que hice como alternativa propia a CKEditor y TinyMCE. Todo lo que puede hacer quien escribe con él, función por función, desde dar formato y montar tablas hasta abrir un Word, exportar a PDF o escribir sin soltar el teclado. Todo se puede probar en la demo.]]></description>
-        </item>
-        <item>
-            <title><![CDATA[OCR Web por dentro: elegir un motor con números y diseñar con reglas]]></title>
-            <link>https://abdell.dev/articulos/ocr-web-por-dentro</link>
-            <guid isPermaLink="false">https://abdell.dev/articulos/ocr-web-por-dentro</guid>
-            <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[Cómo pasó un OCR web de dos motores sin medir a uno fiable que funciona entero en el navegador, y de parecer una plantilla a parecer una herramienta. Un benchmark con imágenes reales de dominio público, PP-OCRv6 con ONNX Runtime en un worker y sin cabeceras especiales, umbrales calibrados, columnas, fotos torcidas, PDF buscable con una fuente de 572 bytes, una fase de escritura a mano que terminó sin añadir nada y un rediseño con reglas que comprueban los tests.]]></description>
         </item>
     </channel>
 </rss>

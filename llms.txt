@@ -66,6 +66,7 @@ Web personal y blog de Abdellah Bukad-duh Rappani (abdell). Cada proyecto tiene 
 
 ## Guías de uso
 
+- [Short Links & QR: enlaces cortos con tu dominio, desde tu WordPress](https://abdell.dev/articulos/short-links-qr-enlaces-cortos-en-tu-wordpress/): Cómo crear enlaces cortos con tu dominio en WordPress: instalación, caducidad, estadísticas de clics, códigos QR, privacidad y API REST.
 - [ABR PDF Tools: comprimir, unir y tachar PDF sin subirlos a ningún sitio](https://abdell.dev/articulos/abr-pdf-tools-comprime-une-y-tacha-pdf-sin-subirlos/): Cómo comprimir un PDF a 1 MB, unir, organizar y tachar datos personales en el navegador sin subir el archivo a ningún servidor. Manual completo.
 - [Vado: manual completo de mi auditor de accesibilidad web](https://abdell.dev/articulos/vado-auditar-la-accesibilidad-de-una-web/): Manual de Vado, un auditor de accesibilidad web: revisiones en directo, inspector, auditorías EN 301 549, informes para el cliente y extensión de Chrome.
 - [ABRGit: manual completo de mi cliente de Git de escritorio](https://abdell.dev/articulos/abrgit-cliente-de-git-de-escritorio/): Manual de ABRGit, un cliente de Git para Windows y Linux: instalación, grafo, stage por líneas, rebase, conflictos, Ctrl+Z, Git Flow y pull requests.
