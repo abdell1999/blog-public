@@ -97,6 +97,7 @@ Web personal y blog de Abdellah Bukad-duh Rappani (abdell). Cada proyecto tiene 
 
 ## Artículos técnicos
 
+- [Short Links & QR por dentro: un acortador en WordPress y su paso por la revisión](https://abdell.dev/articulos/short-links-qr-por-dentro/): Cómo está hecho un acortador de enlaces para WordPress: redirecciones, IP tras un proxy, bots, migraciones y la revisión de WordPress.org.
 - [pages-deploy-kit por dentro: desplegar en GitHub Pages igual desde mi equipo y desde Actions](https://abdell.dev/articulos/pages-deploy-kit-por-dentro/): Cómo está hecha pages-deploy-kit: CLI MIT que publica una web estática en otro repositorio de GitHub Pages con los mismos pasos en local y en Actions.
 - [theme-flow por dentro: tema claro, oscuro y del sistema en extensiones y apps Tauri](https://abdell.dev/articulos/theme-flow-por-dentro/): Cómo está hecha theme-flow: tema claro, oscuro o del sistema para extensiones y apps Tauri que sigue al sistema en directo y sincroniza páginas y ventanas.
 - [ai-model-fetch por dentro: descargar y guardar modelos de IA en el navegador](https://abdell.dev/articulos/ai-model-fetch-por-dentro/): Cómo está hecha ai-model-fetch: descargar modelos de IA en el navegador con progreso, cancelación y sha256, y guardarlos en Cache Storage u OPFS.
