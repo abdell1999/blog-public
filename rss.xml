@@ -4,7 +4,7 @@
         <title>abdell.dev</title>
         <link>https://abdell.dev</link>
         <description>Artículos sobre desarrollo web</description>
-        <lastBuildDate>Wed, 30 Dec 2026 08:54:57 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 30 Dec 2026 09:19:51 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>es</language>
@@ -78,7 +78,7 @@
             <link>https://abdell.dev/articulos/abr-pdf-tools-comprime-une-y-tacha-pdf-sin-subirlos</link>
             <guid isPermaLink="false">https://abdell.dev/articulos/abr-pdf-tools-comprime-une-y-tacha-pdf-sin-subirlos</guid>
             <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[Manual de ABR PDF Tools, seis herramientas PDF que funcionan enteras en el navegador. Comprimir un PDF para que quepa en 1 o 2 MB, unir varios, extraer y reordenar páginas, tachar un DNI o una cuenta bancaria de forma que no se pueda recuperar e inspeccionar qué pesa en un archivo. Sin cuentas, sin subir nada y también sin conexión.]]></description>
+            <description><![CDATA[Manual de ABR PDF Tools, un conjunto de herramientas PDF que funcionan enteras en el navegador. Comprimir un PDF para que quepa en 1 o 2 MB, unir varios, extraer y reordenar páginas, tachar un DNI o una cuenta bancaria de forma que no se pueda recuperar e inspeccionar qué pesa en un archivo. Sin cuentas, sin subir nada y también sin conexión.]]></description>
         </item>
         <item>
             <title><![CDATA[Vado por dentro: un auditor de accesibilidad con NestJS, colas y una extensión de Chrome]]></title>

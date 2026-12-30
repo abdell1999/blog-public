@@ -33,7 +33,7 @@ Web personal y blog de Abdellah Bukad-duh Rappani (abdell). Cada proyecto tiene 
 - [QR Studio](https://abdell.dev/proyectos/qr-studio/) (Web): Generador de QR en el navegador que comprueba que cada código escanea. Diseño con logo, QR con tu foto, lector anti-phishing y lotes desde CSV.
 - [OCR Web](https://abdell.dev/proyectos/ocr-web/) (Web): OCR de imágenes y PDF que funciona entero en el navegador, también en japonés y chino: tres motores, resultado editable y PDF buscable. Sin subir nada.
 - [Awesome Editor](https://abdell.dev/proyectos/awesome-editor/) (Web · Librería): Editor de texto enriquecido en TypeScript, publicado en npm: un núcleo sin framework para Vue, React y Angular, un modelo JSON validado y Word.
-- [ABR PDF Tools](https://abdell.dev/proyectos/pdf-tools/) (Web): Comprime, une, organiza y tacha PDF en el navegador sin subirlos a ningún servidor: tamaño máximo, tachado irreversible y uso sin conexión.
+- [ABR PDF Tools](https://abdell.dev/proyectos/pdf-tools/) (Web): Comprime, une, firma, rellena y tacha PDF en el navegador sin subirlos a ningún servidor: 16 herramientas, tamaño máximo y uso sin conexión.
 
 ## Proyectos — Extensiones de Chrome
 
@@ -158,7 +158,7 @@ Web personal y blog de Abdellah Bukad-duh Rappani (abdell). Cada proyecto tiene 
 - [Cookie Nuke](https://abdell.dev/en/projects/cookie-nuke/) (Extensión): Chrome extension that deletes a site's cookies and storage when you close its last tab, keeping sessions off shared computers. 100% local.
 - [OCR Web](https://abdell.dev/en/projects/ocr-web/) (Web): In-browser OCR for images and PDFs (including Japanese and Chinese) with three engines, side-by-side editing, and searchable PDF export. No uploads.
 - [Awesome Editor](https://abdell.dev/en/projects/awesome-editor/) (Web · Librería): TypeScript rich text editor on npm with thin wrappers for Vue, React, Angular & Web Components, schema-validated JSON, and real Word (.docx) export.
-- [ABR PDF Tools](https://abdell.dev/en/projects/pdf-tools/) (Web): Compress, merge, reorder, and irreversibly redact PDFs in your browser without uploading files. Offline PWA with zero tracking.
+- [ABR PDF Tools](https://abdell.dev/en/projects/pdf-tools/) (Web): Compress, merge, sign, fill and irreversibly redact PDFs in your browser without uploading files. 16 tools, offline PWA, zero tracking.
 - [tauri-update-flow](https://abdell.dev/en/projects/tauri-update-flow/) (Librería): MIT auto-update library for Tauri 2 apps: TypeScript core, Vue and Nuxt adapters, and a Rust tray-quit plugin. Published on npm and crates.io.
 - [tauri-release-kit](https://abdell.dev/en/projects/tauri-release-kit/) (Librería): MIT CLI to build and publish signed Tauri 2 releases locally: Windows on host, Linux in Docker, key verification, latest.json, and GitHub Releases.
 - [locale-flow](https://abdell.dev/en/projects/locale-flow/) (Librería): MIT library that picks the browser language, remembers the choice and checks translation files: Vue, Nuxt, React, Angular and Chrome extensions.
